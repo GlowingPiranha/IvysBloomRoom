@@ -1,0 +1,72 @@
+/* font Elegante */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --ivy-crema-bg: #FDF9E2;
+  /* Sfondo generale caldo */
+  --ivy-crema-nav: #fef7d9;
+  /* Crema più scuro e corposo per la Navbar */
+  --ivy-verde: #1B4D2F;
+  /* Testi eleganti e bottoni */
+  --ivy-oro: #D4AF37;
+  /* Bordi e dettagli sottili */
+  --ivy-testo-scuro: #1C1C1C;
+  /* Paragrafi leggibili */
+}
+
+
+h1,
+h2,
+h3,
+.font-elegant {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+body {
+  background-color: var(--ivy-crema-bg);
+  color: var(--ivy-testo-scuro);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  /* Font pulito per i testi piccoli */
+}
+
+
+.bg-ivy-navbar {
+  background-color: var(--ivy-crema-nav) !important;
+  border-bottom: 1px solid rgba(214, 175, 55, 0.3);
+}
+
+.text-ivy-verde {
+  color: var(--ivy-verde) !important;
+}
+
+.nav-link-ivy {
+  color: var(--ivy-verde) !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link-ivy:hover {
+  color: var(--ivy-oro) !important;
+}
+
+.bg-ivy-toggle {
+  background-color: var(--ivy-verde) !important;
+}
+
+.img-gallery-zoom {
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.card:hover .img-gallery-zoom {
+  transform: scale(1.05);
+}
+
+.shadow-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shadow-hover:hover {
+  transform: translateY(-3px);
+}
