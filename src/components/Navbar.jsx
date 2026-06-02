@@ -5,7 +5,7 @@ export default function Navbar() {
     <nav className="navbar bg-ivy-navbar navbar-expand-lg navbar-dark text-ivy-verde">
       <div className="container">
         {/* logo e nome del sito che rimanda alla home */}
-        <Link className="navbar-brand text-ivy-verde" to="/"><img src="/eye.webp" alt="Ivy's Bloom Room" srcset="" style={{ height: '60px', width: 'auto' }} /> <img src="/ivyscritta.webp" alt="" srcset="" style={{ height: '25px', width: 'auto' }} /></Link>
+        <Link className="navbar-brand text-ivy-verde" to="/"><img src="/eye.webp" alt="Ivy's Bloom Room" srcset="" style={{ height: '60px', width: 'auto' }} /> <img src="/ivyscritta.webp" alt="" srcset="" style={{ height: '22px', width: 'auto' }} /></Link>
 
         {/* Bottone Hamburger solo mobile */}
         <button className="navbar-toggler bg-ivy-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
