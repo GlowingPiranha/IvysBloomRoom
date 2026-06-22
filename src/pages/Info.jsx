@@ -68,7 +68,7 @@ export default function Info() {
               <span className="text-ivy-oro fw-bold text-uppercase small" style={{ letterSpacing: '2px' }}>La Titolare</span>
               <h2 className="text-ivy-verde my-2">Dietro lo Sguardo</h2>
               <p className="text-muted">
-                <em>[Testo Bio Provvisorio] Questo spazio è riservato alla storia e alla filosofia della titolare. Qui racconterai la sua passione per il mondo delle ciglia, i suoi studi, la sua specializzazione e l'obiettivo che si pone per ogni cliente che entra in studio.</em>
+                <em>Ogni applicazione firmata <strong>Ivy's Bloom Room</strong> nasce dalla visione di Ivana Petkovic, Lash Artist professionista guidata dalla passione per l'armonia e la valorizzazione della bellezza autentica. Attraverso un percorso fatto di studio costante, specializzazione e analisi attenta della morfologia del viso, lo studio trasforma ogni trattamento in un'esperienza sartoriale unica.</em>
               </p>
               <p className="text-muted mb-0">
                 L'attenzione al dettaglio e l'utilizzo di materiali di prima qualità garantiscono un risultato elegante, sicuro e perfettamente cucito sui tuoi lineamenti.

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { NavLink, Link } from 'react-router-dom';
 
 export default function Navbar() {
   return (
@@ -16,19 +16,19 @@ export default function Navbar() {
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
             <li className="nav-item m-1">
-              <Link className="nav-link-ivy" to="/">Home</Link>
+              <NavLink className="nav-link-ivy" to="/" end>Home</NavLink>
             </li>
             <li className="nav-item m-1">
-              <Link className="nav-link-ivy" to="/about">About</Link>
+              <NavLink className="nav-link-ivy" to="/about">About</NavLink>
             </li>
             <li className="nav-item m-1">
-              <Link className="nav-link-ivy" to="/galleria">Galleria</Link>
+              <NavLink className="nav-link-ivy" to="/galleria">Galleria</NavLink>
             </li>
             <li className="nav-item m-1">
-              <Link className="nav-link-ivy" to="/tariffario">Tariffario</Link>
+              <NavLink className="nav-link-ivy" to="/tariffario">Tariffario</NavLink>
             </li>
             <li className="nav-item m-1">
-              <Link className="nav-link-ivy" to="contatti">Contatti</Link>
+              <NavLink className="nav-link-ivy" to="/contatti">Contatti</NavLink>
             </li>
           </ul>
         </div>

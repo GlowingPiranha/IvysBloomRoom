@@ -45,10 +45,20 @@ body {
   color: var(--ivy-verde) !important;
   font-weight: 500;
   transition: color 0.3s ease;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 4px;
 }
 
 .nav-link-ivy:hover {
   color: var(--ivy-oro) !important;
+  text-decoration: none;
+}
+
+.nav-link-ivy.active {
+  color: var(--ivy-oro) !important;
+  font-weight: 700;
+  border-bottom: 2px solid var(--ivy-oro);
 }
 
 .bg-ivy-toggle {

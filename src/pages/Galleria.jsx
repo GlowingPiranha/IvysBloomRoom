@@ -1,5 +1,8 @@
-import imgCopertina from '../assets/img_art_2.webp';
+import { useState } from 'react';
+import Lightbox from 'yet-another-react-lightbox';
+import "yet-another-react-lightbox/styles.css"
 
+import imgCopertina from '../assets/img_art_2.webp';
 import imgRisultatoMain from '../assets/img_c_1.webp';
 import imgAzzurriOpen from '../assets/img_c_2.webp';
 import imgVerdiVolume from '../assets/img_c_8.webp';
@@ -19,6 +22,15 @@ const fotoGallery = [
 ];
 
 export default function Galleria() {
+
+  const [index, setIndex] = useState(-1);
+
+  const slides = fotoGallery.map((foto) => ({
+    src: foto.src,
+    alt: foto.alt,
+  }));
+
+
   return (
     <>
       {/* 1. HERO DELLA GALLERIA */}
@@ -49,9 +61,9 @@ export default function Galleria() {
 
         {/* Griglia: 1 colonna su mobile, 2 su tablet, 3 su desktop grandi */}
         <div className="row g-4 justify-content-center">
-          {fotoGallery.map((foto) => (
+          {fotoGallery.map((foto, idx) => (
             <div key={foto.id} className="col-12 col-sm-6 col-lg-4">
-              <div className="card h-100 border-0 bg-transparent shadow-hover">
+              <div className="card h-100 border-0 bg-transparent shadow-hover" style={{ cursor: 'pointer' }} onClick={() => setIndex(idx)}>
                 <div className="position-relative overflow-hidden rounded bg-white" style={{ aspectRatio: '3/4' }}>
                   <img
                     src={foto.src}
@@ -66,6 +78,13 @@ export default function Galleria() {
           ))}
         </div>
       </section>
+
+      <Lightbox
+        open={index >= 0}
+        close={() => setIndex(-1)}
+        index={index}
+        slides={slides}
+      />
     </>
   );
 }
