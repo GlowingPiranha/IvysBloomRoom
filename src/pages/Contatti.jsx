@@ -73,7 +73,11 @@ export default function Contatti() {
                   <span className="fw-semibold text-dark">09:00 - 15:00</span>
                 </li>
                 <li className="d-flex justify-content-between mb-2 pb-1 border-bottom border-light">
-                  <span>Pomeriggio, Sabato e Domenica</span>
+                  <span>Pomeriggio</span>
+                  <span className='fw-semibold text-dark'>Solo su appuntamento</span>
+                </li>
+                <li className="d-flex justify-content-between mb-2 pb-1 border-bottom border-light">
+                  <span>Sabato e Domenica</span>
                   <span className="fw-semibold text-dark">Solo su appuntamento</span>
                 </li>
 

@@ -61,6 +61,30 @@ body {
   border-bottom: 2px solid var(--ivy-oro);
 }
 
+.btn-ivy {
+  background-color: var(--ivy-verde) !important;
+  color: var(--ivy-crema-bg) !important;
+  border: 2px solid var(--ivy-verde) !important;
+  border-radius: 4px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.btn-ivy:hover {
+  background-color: transparent !important;
+  color: var(--ivy-verde) !important;
+  border-color: var(--ivy-verde) !important;
+  text-decoration: none;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(27, 77, 47, 0.15);
+}
+
 .bg-ivy-toggle {
   background-color: var(--ivy-verde) !important;
 }

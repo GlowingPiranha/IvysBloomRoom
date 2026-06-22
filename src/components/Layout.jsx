@@ -28,7 +28,8 @@ export default function Layout() {
               <h5 className="text-ivy-verde small text-uppercase fw-bold mb-3" style={{ letterSpacing: '1px' }}>Orari di Apertura</h5>
               <ul className="list-unstyled text-muted small mb-0">
                 <li className="mb-1">Lunedì - Venerdì: <span className="fw-semibold text-dark">09:00 - 15:00</span></li>
-                <li className="mb-1">Pomeriggio, Sabato e Domenica: <span className="fw-semibold text-dark">solo su appuntamento</span></li>
+                <li className='mb-1'>Pomeriggio: <span className='fw-semibold text-dark'>solo su appuntamento</span></li>
+                <li className="mb-1">Sabato e Domenica: <span className="fw-semibold text-dark">solo su appuntamento</span></li>
               </ul>
             </div>
 
@@ -60,7 +61,7 @@ export default function Layout() {
             <p className="mb-2 mb-md-0">© 2026 ivysbloomroom. Tutti i diritti riservati.</p>
             <p className="mb-0">
               <span className="me-3">Ivana Petkovic</span>
-              <span>P.IVA</span>
+              <span>P.IVA 01440700324</span>
             </p>
           </div>
 

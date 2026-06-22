@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import imgLettino from '../assets/IMG_6674.webp';
 import fotoProfilo from '../assets/img_prof_1.webp';
 import fotoDettaglio from '../assets/img_art_1.webp';
+import fotoEntrata from '../assets/img_entry.webp';
+import fotoCertificato from '../assets/img_prof_3.webp'
 
 
 export default function Info() {
@@ -88,7 +90,16 @@ export default function Info() {
           <div className="col-12 col-md-4">
             <div className="bg-white p-3 rounded shadow-sm border h-100">
               <div className="bg-light rounded mb-3 d-flex align-items-center justify-content-center" style={{ height: '300px' }}>
-                <span className="text-muted small">[ Foto Ingresso Verticale ]</span>
+                <img
+                  src={fotoEntrata}
+                  alt="Dettaglio"
+                  className="img-fluid rounded shadow-sm"
+                  style={{
+                    maxHeight: '300px',
+                    width: '100%',
+                    objectFit: 'cover'
+                  }}
+                />
               </div>
               <h5 className="text-ivy-verde fw-bold">Un caloroso benvenuto</h5>
               <p className="small text-muted mb-0">Un ambiente intimo e riservato pronto ad accoglierti.</p>
@@ -99,7 +110,16 @@ export default function Info() {
           <div className="col-12 col-md-4">
             <div className="bg-white p-3 rounded shadow-sm border h-100">
               <div className="bg-light rounded mb-3 d-flex align-items-center justify-content-center" style={{ height: '300px' }}>
-                <span className="text-muted small">[ Foto Certificati Verticale ]</span>
+                <img
+                  src={fotoCertificato}
+                  alt="Dettaglio"
+                  className="img-fluid rounded shadow-sm"
+                  style={{
+                    maxHeight: '300px',
+                    width: '100%',
+                    objectFit: 'cover'
+                  }}
+                />
               </div>
               <h5 className="text-ivy-verde fw-bold">Competenza Certificata</h5>
               <p className="small text-muted mb-0">Formazione continua e standard professionali elevati per la tua sicurezza.</p>
